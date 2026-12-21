@@ -44,7 +44,16 @@ export function Navbar() {
                     <Link href="#skills" className="px-4 py-3 hover:bg-[#e9ff00] hover:text-black border-[3px] border-transparent hover:border-black dark:hover:border-white transition-all hover:shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:hover:shadow-[4px_4px_0_0_rgba(255,255,255,1)] outline-none focus-visible:bg-[#e9ff00]">SKILLS</Link>
                     <Link href="#projects" className="px-4 py-3 hover:bg-[#e9ff00] hover:text-black border-[3px] border-transparent hover:border-black dark:hover:border-white transition-all hover:shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:hover:shadow-[4px_4px_0_0_rgba(255,255,255,1)] outline-none focus-visible:bg-[#e9ff00]">WORK</Link>
                     <Link href="#contact" className="px-4 py-3 hover:bg-[#e9ff00] hover:text-black border-[3px] border-transparent hover:border-black dark:hover:border-white transition-all hover:shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:hover:shadow-[4px_4px_0_0_rgba(255,255,255,1)] outline-none focus-visible:bg-[#e9ff00] text-[#00e936] dark:text-[#e9ff00]">CONTACT</Link>
+                    <Link href="/dino" title='Play the Dino game (or type "dino" anywhere)' aria-label="Play the Dino game" className="ml-2 px-4 py-3 flex items-center gap-2 bg-[#00e936] text-black border-[3px] border-black dark:border-white shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:shadow-[4px_4px_0_0_rgba(255,255,255,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 transition-all outline-none focus-visible:ring-4 focus-visible:ring-[#e9ff00]"><span aria-hidden="true">🦖</span>DINO</Link>
                 </nav>
+                <div className="md:hidden flex items-center gap-3">
+                <Link
+                    href="/dino"
+                    aria-label="Play the Dino game"
+                    className="p-4 text-2xl leading-none bg-[#00e936] text-black border-[3px] border-black dark:border-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] transition-all hover:shadow-none hover:translate-y-1 hover:translate-x-1 outline-none"
+                >
+                    <span aria-hidden="true">🦖</span>
+                </Link>
                 <button
                     onClick={() => setIsOpen(!isOpen)}
                     className="md:hidden p-4 bg-white dark:bg-black text-black dark:text-white border-[3px] border-black dark:border-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] transition-all hover:shadow-none hover:translate-y-1 hover:translate-x-1 outline-none"
@@ -53,6 +62,7 @@ export function Navbar() {
                 >
                     {isOpen ? <X size={28} strokeWidth={3} /> : <Menu size={28} strokeWidth={3} />}
                 </button>
+                </div>
             </div>
             {/* Mobile Nav Dropdown */}
             {isOpen && (
@@ -62,6 +72,7 @@ export function Navbar() {
                     <Link onClick={() => setIsOpen(false)} href="#skills" className="w-full text-center py-4 bg-white dark:bg-black text-black dark:text-white border-[3px] border-black dark:border-white font-black text-xl uppercase tracking-widest shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]">SKILLS</Link>
                     <Link onClick={() => setIsOpen(false)} href="#projects" className="w-full text-center py-4 bg-white dark:bg-black text-black dark:text-white border-[3px] border-black dark:border-white font-black text-xl uppercase tracking-widest shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]">WORK</Link>
                     <Link onClick={() => setIsOpen(false)} href="#contact" className="w-full text-center py-4 bg-[#e9ff00] text-black border-[3px] border-black dark:border-white font-black text-xl uppercase tracking-widest shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]">CONTACT</Link>
+                    <Link onClick={() => setIsOpen(false)} href="/dino" aria-label="Play the Dino game" className="w-full text-center py-4 bg-[#00e936] text-black border-[3px] border-black dark:border-white font-black text-xl uppercase tracking-widest shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]"><span aria-hidden="true">🦖</span> DINO</Link>
                 </div>
             )}
         </header>
