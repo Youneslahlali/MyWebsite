@@ -5,7 +5,7 @@ import React from "react";
 const projects = [
     {
         title: "NO INTERNET DINO",
-        description: "A clone of the classic Chrome offline dinosaur game. Built purely with React, HTML5 Canvas, and custom physics loop.",
+        description: "A clone of the classic Chrome offline dinosaur game. Built purely with React, HTML5 Canvas, and custom physics loop. Tip: type \"dino\" anywhere on the site to jump straight in.",
         tech: ["Next.js", "Canvas API", "Physics"],
         link: "/dino",
         isInternal: true,

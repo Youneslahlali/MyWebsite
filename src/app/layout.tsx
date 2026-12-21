@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 
 import { CustomCursor } from "@/components/CustomCursor";
 import { MusicPlayer } from "@/components/MusicPlayer";
+import { DinoShortcut } from "@/components/DinoShortcut";
 
 export default function RootLayout({
     children,
@@ -75,6 +76,7 @@ export default function RootLayout({
                 <ThemeProvider>
                     <CustomCursor />
                     <ScrollToTop />
+                    <DinoShortcut />
                     <MusicPlayer />
                     <main className="relative z-10 pb-40">{children}</main>
                     <ThemeToggle />
